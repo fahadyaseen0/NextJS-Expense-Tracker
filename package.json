@@ -3,11 +3,11 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "next dev",
-    "build": "next build",
-    "start": "next start",
+    "dev": "node init && next dev",
+    "build": "node init && next build",
+    "start": "node init && next start",
     "lint": "next lint",
-    "homepage" : "https://github.com/Aayush711/React.js-and-Next.js-Project"
+    "homepage": "https://github.com/Aayush711/React.js-and-Next.js-Project"
   },
   "dependencies": {
     "autoprefixer": "10.4.15",
